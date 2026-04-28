@@ -1,0 +1,2 @@
+epoch,time,train/box_loss,train/cls_loss,train/dfl_loss,metrics/precision(B),metrics/recall(B),metrics/mAP50(B),metrics/mAP50-95(B),val/box_loss,val/cls_loss,val/dfl_loss,lr/pg0,lr/pg1,lr/pg2
+1,60.1268,1.45409,1.81653,1.19133,0.56829,0.59495,0.61458,0.45407,1.28847,1.41927,1.1077,8.33e-06,8.33e-06,8.33e-06
